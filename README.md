@@ -14,6 +14,6 @@ A simple, responsive React application built with **Vite** that displays team me
 
 ## 📦 Getting Started
 
-1. Clone the project:
+1. **Clone the project:**
    ```bash
-   git clone [https://github.com/haymat16/Team-app.git](https://github.com/haymat16/Team-app.git)
+   git clone [https://github.com/haymat16/My-Team-App.git](https://github.com/haymat16/My-Team-App.git)
